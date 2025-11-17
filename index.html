@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restourant Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- HEADER START -->
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="./images/logo.png" alt="logo" />
+      </a>
+      <nav class="navbar">
+        <a href="#home" class="">Home</a>
+        <a href="#about" class="">About</a>
+        <a href="#menu" class="">Menu</a>
+        <a href="#products" class="">Products</a>
+        <a href="#review" class="">Review</a>
+        <a href="#" class="">Contact</a>
+        <a href="#" class="">Blogs</a>
+      </nav>
+      <div class="buttons">
+        <button id="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button id="cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        <button class="bar-btn"><i class="fa-solid fa-bars"></i></button>
+        <div class="search-form">
+          <input
+            type="text"
+            class="navsearch"
+            id="navysearch"
+            placeholder="search here"
+          />
+          <i class="fas fa-search"></i>
+        </div>
+        <div class="cart-items-container">
+          <div class="cart-item">
+            <i class="fa-solid fa-x"></i>
+            <img src="./images/menu-1.png" alt="" />
+            <div class="content">
+              <h3>cart item 01</h3>
+              <div class="price">$15.99/-</div>
+            </div>
+          </div>
+          <div class="cart-item">
+            <i class="fa-solid fa-x"></i>
+            <img src="./images/menu-2.png" alt="" />
+            <div class="content">
+              <h3>cart item 02</h3>
+              <div class="price">$15.99/-</div>
+            </div>
+          </div>
+          <div class="cart-item">
+            <i class="fa-solid fa-x"></i>
+            <img src="./images/menu-3.png" alt="" />
+            <div class="content">
+              <h3>cart item 03</h3>
+              <div class="price">$15.99/-</div>
+            </div>
+          </div>
+          <div class="cart-item">
+            <i class="fa-solid fa-x"></i>
+            <img src="./images/menu-4.png" alt="" />
+            <div class="content">
+              <h3>cart item 04</h3>
+              <div class="price">$15.99/-</div>
+            </div>
+          </div>
+          <a href="" class="btn">Checkout Now</a>
+        </div>
+      </div>
+    </header>
+    <!-- HEADER END  -->
+    <!-- HOME START -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>EXPRESS HOME DELIVERY</h3>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum
+          corporis est repudiandae id quos recusandae repellendus nemo itaque
+          rem iure quod voluptas fugiat explicabo ducimus, consequatur deleniti
+          laudantium natus esse.
+        </p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+    </section>
+    <!-- HOME END-->
+    <!-- menu start -->
+    <section class="menu" id="menu">
+      <h1 class="heading">OUR <span>MENU</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="./images/menu-1.png" alt="" />
+            <span class="menu-category">PİZZA</span>
+            <h3>6 Mını Pızzas</h3>
+            <div class="price">$104.99 <span>$119.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn"> add to card</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="./images/menu-2.png" alt="" />
+            <span class="menu-category">BURGER</span>
+            <h3>5 Mını Burger</h3>
+            <div class="price">$99.99 <span>$109.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn"> add to card</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="./images/menu-3.png" alt="" />
+            <span class="menu-category">PIZZA</span>
+            <h3>2 Mıxed Pızzas</h3>
+            <div class="price">$49.99 <span>$59.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn"> add to card</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="./images/menu-4.png" alt="" />
+            <span class="menu-category">BURGER</span>
+            <h3>3 Meatball Burgers</h3>
+            <div class="price">$79.99 <span>$99.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn"> add to card</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- menu end -->
+    <!-- our products start -->
+    <section class="products" id="products">
+      <h1 class="heading">OUR <span>Products</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Mını BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="./images/product-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$6.99 </b>
+              <span class="amount">110gr/300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#"> <i class="fas fa-plus"></i> </a>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">Mını BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="./images/product-2.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$6.99 </b>
+              <span class="amount">110gr/300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#"> <i class="fas fa-plus"></i> </a>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title">Mını BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="./images/dark-product.jpg" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$6.99 </b>
+              <span class="amount">110gr/300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#"> <i class="fas fa-plus"></i> </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- our products end -->
+    <!-- about us start-->
+    <section class="about" id="about">
+      <h1 class="heading">about <span>us</span></h1>
+      <div class="row">
+        <div class="image">
+          <img src="./images/about.jpg" alt="about" />
+        </div>
+        <div class="content">
+          <h3>What İs The ScretRecipe Of Our Burgers</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero
+            eveniet maxime, quasi veritatis, vel incidunt rem tempore temporibus
+            totam deleniti aperiam ut autem, cum eaque ea! Officia odit minus
+            temporibus.
+          </p>
+          <b></b>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex autem
+            ratione asperiores voluptate soluta. Cupiditate ullam dolorum
+            distinctio accusantium eius provident? Atque, nihil praesentium
+            dolor excepturi quidem rem adipisci voluptatum?
+          </p>
+          <b></b>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex ipsam
+            vitae tempora ipsa voluptate hic quae eligendi excepturi accusantium
+            tenetur in culpa consequuntur commodi cupiditate alias autem,
+            incidunt beatae minus.
+          </p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+    </section>
+    <!-- about us end -->
+    <!-- customer reviews start -->
+    <section class="review" id="review">
+      <h1 class="heading">customer'S <span>reviews</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="./images/quote.png" alt="" />
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. A,
+            sapiente. Pariatur, commodi quos officia cum veniam, necessitatibus
+            beatae culpa eveniet fugit molestias perspiciatis quis? Assumenda,
+            numquam? Voluptate velit aspernatur sint.
+          </p>
+          <img src="./images/avatar-1.png" alt="" class="user" />
+          <h3>Agata Winiecka</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="./images/quote.png" alt="" />
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. A,
+            sapiente. Pariatur, commodi quos officia cum veniam, necessitatibus
+            beatae culpa eveniet fugit molestias perspiciatis quis? Assumenda,
+            numquam? Voluptate velit aspernatur sint.
+          </p>
+          <img src="./images/avatar-2.png" alt="" class="user" />
+          <h3>Egemen Salman</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="./images/quote.png" alt="" />
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. A,
+            sapiente. Pariatur, commodi quos officia cum veniam, necessitatibus
+            beatae culpa eveniet fugit molestias perspiciatis quis? Assumenda,
+            numquam? Voluptate velit aspernatur sint.
+          </p>
+          <img src="./images/avatar-3.png" alt="" class="user" />
+          <h3>Danuta Kaczmarek</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- customer reviews end -->
+    <!-- contact us start -->
+    <section class="contactus">
+      <h1 class="heading">contact <span> us</span></h1>
+      <div class="row">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2442.325731682107!2d21.042169461838895!3d52.25562978986604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc381f3e2d5f%3A0x158b61103ac9b198!2sCentrum%20Praskie%20Koneser!5e0!3m2!1str!2spl!4v1762714846904!5m2!1str!2spl"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <form>
+          <h3>get in touch</h3>
+          <div class="inputbox">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Name" />
+          </div>
+          <div class="inputbox">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="Mail" />
+          </div>
+          <div class="inputbox">
+            <i class="fas fa-phone"></i>
+            <input type="number" placeholder="phone" />
+          </div>
+          <input type="submit" class="btn" value="contact now" />
+        </form>
+      </div>
+    </section>
+    <!-- contact us end -->
+    <!-- our blogs start -->
+    <section class="blogs">
+      <h1 class="heading">Our <span> Blogs</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="./images/blog-1.jpg" alt="" />
+          <h3>How To Make Burgers?</h3>
+          <h5>By Admin/10st May,2020</h5>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repudiandae facere dolorem fuga distinctio debitis consequatur.
+            Placeat aperiam dolorum veniam voluptate corrupti at ab fugiat error
+            tenetur rem minima, dolore incidunt.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+          <img src="./images/blog-2.jpg" alt="" />
+          <h3>How To Make A Small Burgers?</h3>
+          <h5>By Staff/15st May,2020</h5>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repudiandae facere dolorem fuga distinctio debitis consequatur.
+            Placeat aperiam dolorum veniam voluptate corrupti at ab fugiat error
+            tenetur rem minima, dolore incidunt.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+          <img src="./images/blog-3.jpg" alt="" />
+          <h3>Tasty And Refreshing Coffe</h3>
+          <h5>By Admin/21st May,2020</h5>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Repudiandae facere dolorem fuga distinctio debitis consequatur.
+            Placeat aperiam dolorum veniam voluptate corrupti at ab fugiat error
+            tenetur rem minima, dolore incidunt.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+    <!-- our blogs end -->
+    <!-- footer-start -->
+    <footer class="footer">
+      <div class="search">
+        <input type="text" placeholder="search" />
+        <button>
+          <a href="#">Search</a>
+        </button>
+      </div>
+      <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-pinterest"></i>
+      </div>
+      <div class="bar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Products</a>
+        <a href="#">Review</a>
+        <a href="#">Contact</a>
+        <a href="#">Blogs</a>
+      </div>
+      <span
+        >Created By <a href="#">Egemen Salman</a> | all Rights Reserved</span
+      >
+    </footer>
+    <!-- footer-end -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
